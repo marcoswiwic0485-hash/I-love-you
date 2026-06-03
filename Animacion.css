@@ -1,0 +1,33 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:black;
+    overflow:hidden;
+}
+
+#canvas{
+    position:fixed;
+    top:0;
+    left:0;
+}
+
+#mensaje{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:#ff69b4;
+    font-size:70px;
+    font-family:Arial, sans-serif;
+    font-weight:bold;
+    opacity:0;
+    text-shadow:
+    0 0 10px #ff69b4,
+    0 0 20px #ff69b4,
+    0 0 40px #ff1493;
+    transition:2s;
+}
